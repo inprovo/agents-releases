@@ -4,7 +4,7 @@ Je Claude Code-agents in één venster: links je projecten en agents met hun sta
 
 ## Installeren
 
-1. Download de nieuwste `Agents-Setup-x.y.z.exe` bij [Releases](https://github.com/inprovo/agents-releases/releases/latest).
+1. Download [inprovo-agents-setup.exe](https://github.com/inprovo/agents-releases/releases/latest/download/inprovo-agents-setup.exe).
 2. Voer hem uit. Windows kan een SmartScreen-waarschuwing tonen; kies dan **Meer informatie → Toch uitvoeren**.
 
 Claude Code moet op de pc geïnstalleerd zijn. Updates worden daarna vanzelf gedownload en bij het afsluiten geïnstalleerd.
